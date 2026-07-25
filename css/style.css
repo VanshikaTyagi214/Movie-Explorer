@@ -1,0 +1,514 @@
+/* ===========================
+   Google Reset
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#111827;
+    color:#fff;
+}
+
+/* ===========================
+   Navbar
+=========================== */
+
+nav{
+    width:100%;
+    background:#000;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#ff4757;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:#ff4757;
+}
+
+/* ===========================
+   Hero Section
+=========================== */
+
+.hero{
+
+    height:75vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1600&auto=format&fit=crop");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+.hero h1{
+
+    font-size:60px;
+
+    margin-bottom:10px;
+
+}
+
+.hero p{
+
+    color:#ddd;
+
+    font-size:22px;
+
+    margin-bottom:30px;
+
+}
+
+/* ===========================
+   Search Box
+=========================== */
+
+.search-box{
+
+    display:flex;
+
+}
+
+.search-box input{
+
+    width:420px;
+
+    padding:15px;
+
+    border:none;
+
+    outline:none;
+
+    font-size:18px;
+
+    border-radius:8px 0 0 8px;
+
+}
+
+.search-box button{
+
+    padding:15px 30px;
+
+    border:none;
+
+    cursor:pointer;
+
+    background:#ff4757;
+
+    color:white;
+
+    font-size:18px;
+
+    border-radius:0 8px 8px 0;
+
+    transition:.3s;
+
+}
+
+.search-box button:hover{
+
+    background:#ff2d44;
+
+}
+
+/* ===========================
+   Movie Section
+=========================== */
+
+.movies{
+
+    padding:60px;
+
+}
+
+.movies h2{
+
+    margin-bottom:30px;
+
+    font-size:35px;
+
+}
+
+/* ===========================
+   Grid
+=========================== */
+
+.movie-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:30px;
+
+}
+
+/* ===========================
+   Movie Card
+=========================== */
+
+.card{
+
+    background:#1f2937;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.4);
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card img{
+
+    width:100%;
+
+    height:360px;
+
+    object-fit:cover;
+
+    transition:.4s;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.06);
+
+}
+
+.card h3{
+
+    padding:15px;
+
+    font-size:20px;
+
+}
+
+.card p{
+
+    padding:0 15px 20px;
+
+    font-size:18px;
+
+}
+
+/* Rating */
+
+.green{
+
+    color:#00ff66;
+
+    font-weight:bold;
+
+}
+
+.orange{
+
+    color:orange;
+
+    font-weight:bold;
+
+}
+
+.red{
+
+    color:red;
+
+    font-weight:bold;
+
+}
+
+/* Favorite Button */
+
+.fav-btn{
+
+    width:90%;
+
+    margin:0 5% 20px;
+
+    padding:10px;
+
+    background:#ff4757;
+
+    border:none;
+
+    color:white;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.fav-btn:hover{
+
+    background:#ff2d44;
+
+}
+/* ===========================
+   Loader
+=========================== */
+
+.loader{
+    width:60px;
+    height:60px;
+    border:8px solid #3b3b3b;
+    border-top:8px solid #ff4757;
+    border-radius:50%;
+    margin:40px auto;
+    display:none;
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+    100%{
+        transform:rotate(360deg);
+    }
+}
+
+/* ===========================
+   Modal
+=========================== */
+
+.modal{
+    display:none;
+    position:fixed;
+    left:0;
+    top:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.85);
+    justify-content:center;
+    align-items:center;
+    z-index:1000;
+}
+
+.modal-content{
+    width:550px;
+    max-width:90%;
+    background:#1f2937;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+    position:relative;
+    animation:popup .3s ease;
+}
+
+@keyframes popup{
+    from{
+        transform:scale(.8);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+.close{
+    position:absolute;
+    top:15px;
+    right:20px;
+    font-size:30px;
+    cursor:pointer;
+    color:#fff;
+}
+
+.close:hover{
+    color:#ff4757;
+}
+
+.modal-content img{
+    width:220px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.modal-content h2{
+    margin-bottom:15px;
+}
+
+.modal-content p{
+    color:#ddd;
+    line-height:1.7;
+    margin:10px 0;
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111827;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#ff4757;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#ff2d44;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:992px){
+
+    nav{
+        padding:20px;
+    }
+
+    .hero h1{
+        font-size:45px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    nav ul li{
+        margin:10px;
+    }
+
+    .hero{
+        padding:20px;
+        height:60vh;
+    }
+
+    .hero h1{
+        font-size:35px;
+    }
+
+    .hero p{
+        font-size:17px;
+    }
+
+    .search-box{
+        width:100%;
+        flex-direction:column;
+    }
+
+    .search-box input{
+        width:100%;
+        border-radius:8px;
+        margin-bottom:10px;
+    }
+
+    .search-box button{
+        width:100%;
+        border-radius:8px;
+    }
+
+    .movies{
+        padding:20px;
+    }
+
+    .movie-container{
+        grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    }
+
+    .card img{
+        height:280px;
+    }
+
+    .modal-content img{
+        width:180px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .hero h1{
+        font-size:28px;
+    }
+
+    .movies h2{
+        font-size:28px;
+    }
+
+    .logo{
+        font-size:22px;
+    }
+
+}
