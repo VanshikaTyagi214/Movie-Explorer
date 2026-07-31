@@ -37,14 +37,6 @@ https://github.com/VanshikaTyagi214/Movie-Explorer
 
 ---
 
-## 📸 Screenshots
-
-### Home Page
-
-(Add a screenshot here)
-
----
-
 ## 📁 Project Structure
 
 ```
